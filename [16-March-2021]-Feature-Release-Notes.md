@@ -7,4 +7,4 @@
 ### @quintype/framework feature Release
 |_Github_id_|_Feature/Defect_|_Description_|QA Sign-off|Comment|Automated|
 |---------|--------|--------------|---------|----------|----------|
-|[#308](https://github.com/quintype/ace-planning/issues/308)|Add Render Loadable Redux Components| Yes |NA|NA|
+|[#308](https://github.com/quintype/ace-planning/issues/308)|Add Render Loadable Redux Components| Yes |NA|NA|NA|
